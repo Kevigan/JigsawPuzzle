@@ -1,0 +1,498 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 273c1583fb2bb2042a08cf8b516c7cd5, type: 3}
+  m_Name: TestPuzzleData
+  m_EditorClassIdentifier: Assembly-CSharp::JigsawPuzzle.PuzzleData
+  _sourceTexture: {fileID: 2800000, guid: 141ab0825f93aa84ea9e39152a603996, type: 3}
+  _rows: 4
+  _columns: 4
+  _pieces:
+  - _id: 0
+    _gridPosition: {x: 0, y: 0}
+    _topEdge:
+      _type: 2
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 467621940
+    _rightEdge:
+      _type: 1
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 911000263
+    _bottomEdge:
+      _type: 0
+      _width: 0
+      _depth: 0
+      _offset: 0
+      _seed: 0
+    _leftEdge:
+      _type: 0
+      _width: 0
+      _depth: 0
+      _offset: 0
+      _seed: 0
+    _topNeighborId: 4
+    _rightNeighborId: 1
+    _bottomNeighborId: -1
+    _leftNeighborId: -1
+  - _id: 1
+    _gridPosition: {x: 1, y: 0}
+    _topEdge:
+      _type: 1
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 1300835636
+    _rightEdge:
+      _type: 1
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 95007772
+    _bottomEdge:
+      _type: 0
+      _width: 0
+      _depth: 0
+      _offset: 0
+      _seed: 0
+    _leftEdge:
+      _type: 2
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 911000263
+    _topNeighborId: 5
+    _rightNeighborId: 2
+    _bottomNeighborId: -1
+    _leftNeighborId: 0
+  - _id: 2
+    _gridPosition: {x: 2, y: 0}
+    _topEdge:
+      _type: 2
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 1462312080
+    _rightEdge:
+      _type: 1
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 1209178299
+    _bottomEdge:
+      _type: 0
+      _width: 0
+      _depth: 0
+      _offset: 0
+      _seed: 0
+    _leftEdge:
+      _type: 2
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 95007772
+    _topNeighborId: 6
+    _rightNeighborId: 3
+    _bottomNeighborId: -1
+    _leftNeighborId: 1
+  - _id: 3
+    _gridPosition: {x: 3, y: 0}
+    _topEdge:
+      _type: 1
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 335571084
+    _rightEdge:
+      _type: 0
+      _width: 0
+      _depth: 0
+      _offset: 0
+      _seed: 0
+    _bottomEdge:
+      _type: 0
+      _width: 0
+      _depth: 0
+      _offset: 0
+      _seed: 0
+    _leftEdge:
+      _type: 2
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 1209178299
+    _topNeighborId: 7
+    _rightNeighborId: -1
+    _bottomNeighborId: -1
+    _leftNeighborId: 2
+  - _id: 4
+    _gridPosition: {x: 0, y: 1}
+    _topEdge:
+      _type: 1
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 838984701
+    _rightEdge:
+      _type: 1
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 851301359
+    _bottomEdge:
+      _type: 1
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 467621940
+    _leftEdge:
+      _type: 0
+      _width: 0
+      _depth: 0
+      _offset: 0
+      _seed: 0
+    _topNeighborId: 8
+    _rightNeighborId: 5
+    _bottomNeighborId: 0
+    _leftNeighborId: -1
+  - _id: 5
+    _gridPosition: {x: 1, y: 1}
+    _topEdge:
+      _type: 2
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 887420989
+    _rightEdge:
+      _type: 1
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 951830013
+    _bottomEdge:
+      _type: 2
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 1300835636
+    _leftEdge:
+      _type: 2
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 851301359
+    _topNeighborId: 9
+    _rightNeighborId: 6
+    _bottomNeighborId: 1
+    _leftNeighborId: 4
+  - _id: 6
+    _gridPosition: {x: 2, y: 1}
+    _topEdge:
+      _type: 1
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 968663993
+    _rightEdge:
+      _type: 2
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 484230290
+    _bottomEdge:
+      _type: 1
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 1462312080
+    _leftEdge:
+      _type: 2
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 951830013
+    _topNeighborId: 10
+    _rightNeighborId: 7
+    _bottomNeighborId: 2
+    _leftNeighborId: 5
+  - _id: 7
+    _gridPosition: {x: 3, y: 1}
+    _topEdge:
+      _type: 1
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 1254718165
+    _rightEdge:
+      _type: 0
+      _width: 0
+      _depth: 0
+      _offset: 0
+      _seed: 0
+    _bottomEdge:
+      _type: 2
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 335571084
+    _leftEdge:
+      _type: 1
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 484230290
+    _topNeighborId: 11
+    _rightNeighborId: -1
+    _bottomNeighborId: 3
+    _leftNeighborId: 6
+  - _id: 8
+    _gridPosition: {x: 0, y: 2}
+    _topEdge:
+      _type: 2
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 107289211
+    _rightEdge:
+      _type: 1
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 1771999715
+    _bottomEdge:
+      _type: 2
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 838984701
+    _leftEdge:
+      _type: 0
+      _width: 0
+      _depth: 0
+      _offset: 0
+      _seed: 0
+    _topNeighborId: 12
+    _rightNeighborId: 9
+    _bottomNeighborId: 4
+    _leftNeighborId: -1
+  - _id: 9
+    _gridPosition: {x: 1, y: 2}
+    _topEdge:
+      _type: 2
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 1137662473
+    _rightEdge:
+      _type: 1
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 881409314
+    _bottomEdge:
+      _type: 1
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 887420989
+    _leftEdge:
+      _type: 2
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 1771999715
+    _topNeighborId: 13
+    _rightNeighborId: 10
+    _bottomNeighborId: 5
+    _leftNeighborId: 8
+  - _id: 10
+    _gridPosition: {x: 2, y: 2}
+    _topEdge:
+      _type: 2
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 1475205759
+    _rightEdge:
+      _type: 1
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 974188881
+    _bottomEdge:
+      _type: 2
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 968663993
+    _leftEdge:
+      _type: 2
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 881409314
+    _topNeighborId: 14
+    _rightNeighborId: 11
+    _bottomNeighborId: 6
+    _leftNeighborId: 9
+  - _id: 11
+    _gridPosition: {x: 3, y: 2}
+    _topEdge:
+      _type: 1
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 1325979406
+    _rightEdge:
+      _type: 0
+      _width: 0
+      _depth: 0
+      _offset: 0
+      _seed: 0
+    _bottomEdge:
+      _type: 2
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 1254718165
+    _leftEdge:
+      _type: 2
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 974188881
+    _topNeighborId: 15
+    _rightNeighborId: -1
+    _bottomNeighborId: 7
+    _leftNeighborId: 10
+  - _id: 12
+    _gridPosition: {x: 0, y: 3}
+    _topEdge:
+      _type: 0
+      _width: 0
+      _depth: 0
+      _offset: 0
+      _seed: 0
+    _rightEdge:
+      _type: 1
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 1189175696
+    _bottomEdge:
+      _type: 1
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 107289211
+    _leftEdge:
+      _type: 0
+      _width: 0
+      _depth: 0
+      _offset: 0
+      _seed: 0
+    _topNeighborId: -1
+    _rightNeighborId: 13
+    _bottomNeighborId: 8
+    _leftNeighborId: -1
+  - _id: 13
+    _gridPosition: {x: 1, y: 3}
+    _topEdge:
+      _type: 0
+      _width: 0
+      _depth: 0
+      _offset: 0
+      _seed: 0
+    _rightEdge:
+      _type: 2
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 1131359831
+    _bottomEdge:
+      _type: 1
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 1137662473
+    _leftEdge:
+      _type: 2
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 1189175696
+    _topNeighborId: -1
+    _rightNeighborId: 14
+    _bottomNeighborId: 9
+    _leftNeighborId: 12
+  - _id: 14
+    _gridPosition: {x: 2, y: 3}
+    _topEdge:
+      _type: 0
+      _width: 0
+      _depth: 0
+      _offset: 0
+      _seed: 0
+    _rightEdge:
+      _type: 1
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 1110746667
+    _bottomEdge:
+      _type: 1
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 1475205759
+    _leftEdge:
+      _type: 1
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 1131359831
+    _topNeighborId: -1
+    _rightNeighborId: 15
+    _bottomNeighborId: 10
+    _leftNeighborId: 13
+  - _id: 15
+    _gridPosition: {x: 3, y: 3}
+    _topEdge:
+      _type: 0
+      _width: 0
+      _depth: 0
+      _offset: 0
+      _seed: 0
+    _rightEdge:
+      _type: 0
+      _width: 0
+      _depth: 0
+      _offset: 0
+      _seed: 0
+    _bottomEdge:
+      _type: 2
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 1325979406
+    _leftEdge:
+      _type: 2
+      _width: 0.38
+      _depth: 0.24
+      _offset: 0
+      _seed: 1110746667
+    _topNeighborId: -1
+    _rightNeighborId: -1
+    _bottomNeighborId: 11
+    _leftNeighborId: 14
